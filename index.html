@@ -1,19 +1,148 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto Web</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #0f172a, #1e293b);
+      color: #f8fafc;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+
+    .container{
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .title{
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .title h1{
+      font-size: 3rem;
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .title p{
+      color: #cbd5e1;
+      font-size: 1.1rem;
+    }
+
+    .card{
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 30px;
+      margin-bottom: 30px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover{
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    h2{
+      color: #38bdf8;
+      margin-bottom: 15px;
+      font-size: 1.6rem;
+    }
+
+    p{
+      color: #e2e8f0;
+      font-size: 1.05rem;
+    }
+
+    .highlight{
+      color: #facc15;
+      font-weight: bold;
+    }
+
+    footer{
+      text-align: center;
+      margin-top: 40px;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    @media(max-width: 768px){
+      .title h1{
+        font-size: 2.2rem;
+      }
+
+      .card{
+        padding: 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-    <h2>¿El web como lo conociste la primera vez en tu vida ya no existe (o ya no existirá)?</h2>
-    <h3>Desde que tengo memoria lo que más me acuerdo fue youtube que antes tenia un icono de television cuadrada</h3>
-    <h2>¿Qué tecnologías usarías para crear una red con tus vecinos (Ya no hay internet)?</h2>
-    <h3>Si ya no existiera internet, usaría tecnologías como redes Wi-Fi Mesh para conectar casas cercanas entre sí, servidores locales con Raspberry Pi para compartir información y archivos, y Ethernet para mantener conexiones estables entre algunos puntos importantes. También usaría Linux y Docker para administrar servicios locales como chats, almacenamiento de archivos o páginas comunitarias. Así se podría crear una especie de “internet vecinal” independiente.</h3>
-    <h2>Menciona 1 proyecto web lleno de imaginación que te gustaría hacer</h2>
-    <h3>Un proyecto web lleno de imaginación que me gustaría hacer sería una plataforma llamada “Memory Streets”, donde las personas puedan dejar recuerdos digitales en lugares específicos del mundo donde hablen de temas deportivos, y de igual forma momentos donde el racismo tuvo un impacto en el deporte. Al entrar a una calle, parque o edificio, podrías ver historias, fotos, audios o mensajes que otras personas dejaron relacionados con ese lugar. La idea sería convertir las ciudades en mapas interactivos llenos de memorias y experiencias.</h3>
-    <h2>Propuesta</h2>
-    <h3></h3>
-    
+
+  <div class="container">
+
+    <div class="title">
+      <h1>Proyecto Web 🌍</h1>
+      <p>Tecnología, arte y reflexión social dentro del deporte</p>
+    </div>
+
+    <div class="card">
+      <h2>¿El web como lo conociste la primera vez en tu vida ya no existe (o ya no existirá)?</h2>
+      <p>
+        Desde que tengo memoria lo que más me acuerdo fue YouTube, que antes tenía un icono de televisión cuadrada.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>¿Qué tecnologías usarías para crear una red con tus vecinos (Ya no hay internet)?</h2>
+      <p>
+        Si ya no existiera internet, usaría tecnologías como redes Wi-Fi Mesh para conectar casas cercanas entre sí, servidores locales con Raspberry Pi para compartir información y archivos, y Ethernet para mantener conexiones estables entre algunos puntos importantes. También usaría Linux y Docker para administrar servicios locales como chats, almacenamiento de archivos o páginas comunitarias. Así se podría crear una especie de “internet vecinal” independiente.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Menciona 1 proyecto web lleno de imaginación que te gustaría hacer</h2>
+      <p>
+        Un proyecto web lleno de imaginación que me gustaría hacer sería una plataforma llamada 
+        <span class="highlight">“Memory Streets”</span>, donde las personas puedan dejar recuerdos digitales en lugares específicos del mundo donde hablen de temas deportivos, y de igual forma momentos donde el racismo tuvo un impacto en el deporte. Al entrar a una calle, parque o edificio, podrías ver historias, fotos, audios o mensajes que otras personas dejaron relacionados con ese lugar. La idea sería convertir las ciudades en mapas interactivos llenos de memorias y experiencias.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Propuesta</h2>
+      <p>
+        Este proyecto es una plataforma interactiva donde las personas pueden reportar experiencias o momentos de racismo dentro del deporte. A partir de cada historia, una inteligencia artificial transforma esos testimonios en obras de arte digitales únicas, convirtiendo experiencias negativas en piezas visuales que generan reflexión, conciencia y conversación.
+        <br><br>
+        La plataforma busca unir tecnología, deporte y arte para visibilizar problemáticas sociales que muchas veces son ignoradas dentro de estadios, canchas y competencias. Cada obra creada funciona como una voz visual que representa emociones, historias reales y la lucha contra la discriminación.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>¿Qué hace único al proyecto?</h2>
+      <p>
+        Lo que hace único a este proyecto es la combinación entre inteligencia artificial, arte y activismo social. No solo permite reportar casos de racismo, sino que transforma cada experiencia en una representación artística generada por IA. En lugar de que las historias queden únicamente como texto o estadísticas, se convierten en imágenes con impacto emocional y visual que ayudan a crear empatía y conciencia.
+      </p>
+    </div>
+
+    <footer>
+      Proyecto desarrollado por Eugenio Loeza ⚽🎨🤖
+    </footer>
+
+  </div>
+
 </body>
 </html>
